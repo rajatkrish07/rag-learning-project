@@ -1,1 +1,9 @@
-Python is a high-level, interpreted programming language. It was created by Guido van Rossum and first released in 1991. Python's design philosophy emphasizes code readability with its notable use of significant whitespace.
+Python is a high-level, interpreted, general-purpose programming language widely used in computer science and software development. Known for its simple syntax, readability, and extensive library ecosystem, Python enables developers to build applications efficiently with relatively less code.
+
+Python supports multiple programming paradigms, including Procedural Programming, Object-Oriented Programming (OOP), and Functional Programming. Its core concepts include variables, data types, conditional statements, loops, functions, exception handling, file handling, modules, and classes.
+
+Python provides powerful libraries and frameworks for different domains. Libraries such as NumPy and Pandas are used for data manipulation and analysis, while Scikit-learn supports Machine Learning applications. Frameworks such as Django, Flask, and FastAPI are commonly used for backend and web development. Python also plays a significant role in Generative AI through frameworks such as LangChain and libraries for integrating Large Language Models (LLMs).
+
+Its applications span web development, automation, data science, Artificial Intelligence, Machine Learning, cybersecurity, and scientific computing.
+
+Due to its versatility, strong community support, and extensive ecosystem, Python remains one of the most widely adopted programming languages in modern computer science.

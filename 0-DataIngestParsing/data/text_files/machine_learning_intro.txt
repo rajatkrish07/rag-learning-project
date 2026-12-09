@@ -1,1 +1,11 @@
-Machine learning is a subset of artificial intelligence (AI) that focuses on building systems that can learn from and make decisions based on data. It involves algorithms that improve automatically through experience and by the use of data. Machine learning is widely used in various applications, including recommendation systems, image and speech recognition, and predictive analytics.
+Machine Learning (ML) in Computer Science
+
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that enables computer systems to learn from data, identify patterns, and make predictions or decisions without being explicitly programmed for every task. It uses algorithms and statistical techniques to improve performance through experience.
+
+Machine Learning is broadly classified into three categories: Supervised Learning, Unsupervised Learning, and Reinforcement Learning. Supervised Learning uses labelled datasets for prediction and classification, while Unsupervised Learning identifies hidden patterns in unlabelled data. Reinforcement Learning trains models through rewards and penalties based on their actions.
+
+Common ML algorithms include Linear Regression, Logistic Regression, Decision Trees, Random Forest, K-Nearest Neighbors (KNN), and Support Vector Machines (SVM).
+
+Popular tools and libraries include Python, Scikit-learn, TensorFlow, PyTorch, and Pandas. Machine Learning has applications in fraud detection, recommendation systems, predictive analytics, image recognition, medical diagnosis, and spam filtering.
+
+It plays a crucial role in modern computer science by enabling intelligent, data-driven applications that continuously improve their accuracy and efficiency.
