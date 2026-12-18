@@ -1075,6 +1075,15 @@ wheels = [
 ]
 
 [[package]]
+name = "docx2txt"
+version = "0.10"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/17/a4/ee7583bec354aaf5225cf287727ea62f88440eb09f8e2075c24d53359826/docx2txt-0.10.tar.gz", hash = "sha256:410cc053bd8629a70c22e931ffda9dbada0c2fcfce4c58c394408a995eb3f60d", size = 3967, upload-time = "2026-12-12T21:17:27.832Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3f/f0/7699bb6fbec3c6a8338c1bb3892d7fbb83387a882686e2e7cac7f64c19e3/docx2txt-0.10-py3-none-any.whl", hash = "sha256:d164645f477a6f32e45fac6b700d316a9d31d5e3e63392b8b0589c0db6206eb9", size = 4626, upload-time = "2026-12-12T21:17:27.033Z" },
+]
+
+[[package]]
 name = "durationpy"
 version = "0.12"
 source = { registry = "https://pypi.org/simple" }
@@ -4842,6 +4851,19 @@ wheels = [
 ]
 
 [[package]]
+name = "python-docx"
+version = "1.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "lxml" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a9/f7/eddfe33871520adab45aaa1a71f0402a2252050c14c7e3009446c8f4701c/python_docx-1.2.0.tar.gz", hash = "sha256:7bc9d7b7d8a69c9c02ca09216118c86552704edc23bac179283f2e38f86220ce", size = 5723256, upload-time = "2025-06-16T20:46:27.921Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d0/00/1e03a4989fa5795da308cd774f05b704ace555a70f9bf9d3be057b680bcf/python_docx-1.2.0-py3-none-any.whl", hash = "sha256:3fd478f3250fbbbfd3b94fe1e985955737c145627498896a8a6bf81f4baf66c7", size = 252987, upload-time = "2025-06-16T20:46:22.506Z" },
+]
+
+[[package]]
 name = "python-dotenv"
 version = "1.2.4"
 source = { registry = "https://pypi.org/simple" }
@@ -5006,6 +5028,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "chromadb" },
+    { name = "docx2txt" },
     { name = "faiss-cpu" },
     { name = "ipykernel" },
     { name = "langchain" },
@@ -5016,6 +5039,7 @@ dependencies = [
     { name = "pandas" },
     { name = "pymupdf" },
     { name = "pypdf" },
+    { name = "python-docx" },
     { name = "python-dotenv" },
     { name = "sentence-transformers" },
     { name = "tiktoken" },
@@ -5026,6 +5050,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "chromadb", specifier = ">=1.5.9" },
+    { name = "docx2txt", specifier = ">=0.10" },
     { name = "faiss-cpu", specifier = ">=1.16.1" },
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "langchain", specifier = ">=1.6.0" },
@@ -5036,6 +5061,7 @@ requires-dist = [
     { name = "pandas", specifier = ">=3.1.2" },
     { name = "pymupdf", specifier = ">=2.2" },
     { name = "pypdf", specifier = ">=6.21.4" },
+    { name = "python-docx", specifier = ">=1.2.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
     { name = "tiktoken", specifier = ">=0.14.0" },
